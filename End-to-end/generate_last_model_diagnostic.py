@@ -22,7 +22,6 @@ from model import HybridGarch
 
 
 SEED = 42
-# Set FILE_PATH to your local copy of the WIKI Prices dataset
 FILE_PATH = Path(r"path/to/WIKI_PRICES_212b326a081eacca455e13140d7bb9db.zip")
 CHECKPOINT = ROOT / "finetune_real_zeroaware_r2min1e8_best.weights.h5"
 OUT_PATH = Path(__file__).parent / "nn_garch_real_test_diagnostic.png"
